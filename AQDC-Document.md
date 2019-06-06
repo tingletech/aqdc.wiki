@@ -1,0 +1,1 @@
+An AQDC Document is an ordered set of AQDC Elements that will be used to provide a description of library content to an end user in an access system.
